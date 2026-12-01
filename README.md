@@ -40,13 +40,20 @@ The toolkit will grow across five connected decision areas. Resources will appea
 
 The framework areas are related: opportunity assessment identifies the need; value realization defines the outcome; portfolio optimization and sourcing shape the options; platform evaluation tests whether a candidate fits the enterprise target state.
 
+## Related LinkedIn posts
+
+| Post | Theme | Link |
+| --- | --- | --- |
+| Post 01 | Business First, Technology Second | [Read the post](https://lnkd.in/p/dMyPcYQZ) |
+| Post 02 | Productivity vs. Business Value Realization | [Read the post](https://lnkd.in/p/dFW-eDm4) |
+
 ## Examples and confidentiality
 
 Examples will use fictional organizations and synthetic data. The material is independently developed and will not include employer-specific implementations, proprietary information, or confidential project details. Any vendor comparisons will be explicitly illustrative and will not imply endorsement.
 
 ## Release approach
 
-Resources will be added progressively. Each release will include a clear purpose, instructions for use, assumptions, and evidence or scoring guidance where relevant. Once a resource is published, this README will link to that completed resource. The [LinkedIn series](https://www.linkedin.com/in/shraddhabhoir/) will provide the thought-leadership context as related posts are published.
+Resources will be added progressively. Each release will include a clear purpose, instructions for use, assumptions, and evidence or scoring guidance where relevant. Once a resource is published, this README will link to that completed resource. New thought-leadership posts will be added to the LinkedIn table above as they are published. Follow [Shraddha Bhoir on LinkedIn](https://www.linkedin.com/in/shraddhabhoir/) for future posts.
 
 ## About
 
